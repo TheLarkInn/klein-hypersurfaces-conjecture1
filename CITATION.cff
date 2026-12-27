@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you reference this draft manuscript or Lean 4.36.0 formalization, please cite it as below."
+title: "Coupled-Character Elimination, Unconditional Proof of Conjecture 1 of Pastrana-Villaflor Through Dimension 12, and the Hodge Conjecture for All Klein Hypersurfaces of Dimension n in {4, 8, 10, 12}"
+authors:
+  - family-names: Larkin
+    given-names: Sean
+date-released: 2026-12-27
+version: "0.1.0-draft"
+url: "https://github.com/TheLarkInn/klein-hypersurfaces-conjecture1"

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 490" width="1400" height="490">
+  <defs>
+    <style>
+      .bg { fill: #070b14; }
+      .p { fill: #0d1526; stroke: #24385c; stroke-width: 1.6; }
+      .pa { fill: #1c160c; stroke: #f59e0b; stroke-width: 1.8; }
+      .pg { fill: #0b1f18; stroke: #34d399; stroke-width: 1.8; }
+      .pc { fill: #0d1d33; stroke: #38bdf8; stroke-width: 1.8; }
+      .title { font-family: "Georgia", serif; font-size: 24px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-family: "Segoe UI", sans-serif; font-size: 13px; fill: #94a3b8; }
+      .sec { font-family: "Segoe UI", sans-serif; font-size: 11.5px; font-weight: 700; letter-spacing: 1px; fill: #38bdf8; }
+      .seca { fill: #fbbf24; } .secg { fill: #34d399; }
+      .h { font-family: "Segoe UI", sans-serif; font-size: 14.5px; font-weight: 700; fill: #f8fafc; }
+      .b { font-family: "Segoe UI", sans-serif; font-size: 12px; fill: #cbd5e1; }
+      .s { font-family: "Segoe UI", sans-serif; font-size: 11px; fill: #94a3b8; }
+      .m { font-family: "Consolas", monospace; font-size: 11.4px; fill: #7dd3fc; }
+      .ma { font-family: "Consolas", monospace; font-size: 11.4px; fill: #fcd34d; }
+      .mg { font-family: "Consolas", monospace; font-size: 11.4px; fill: #6ee7b7; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="1400" height="490"/>
+  <text x="36" y="42" class="title">Technique 1 · Exact Prime-Power Collapse &amp; Theorem 3.3+ (Coupled-Character Elimination)</text>
+  <text x="36" y="64" class="sub">Turning Pastrana–Villaflor's "astronomical" finiteness bound into a 0.03s–47.1s Lean-certified exhaustive proof through dimension n = 12</text>
+  <line x1="36" y1="80" x2="1364" y2="80" stroke="#1e293b" stroke-width="1.3"/>
+
+  <!-- Step 1 -->
+  <rect x="36" y="100" width="308" height="356" class="pc"/>
+  <text x="54" y="126" class="sec">STEP 1 · PIGEONHOLE + ORDER BOUND</text>
+  <text x="54" y="150" class="h">Kill All Infinite Primes q</text>
+  <text x="54" y="174" class="b">For qᵇ ∈ B (|G_q| ≥ 2), Eq. (3.2) says:</text>
+  <rect x="54" y="188" width="272" height="40" fill="#081224" stroke="#38bdf8"/>
+  <text x="190" y="213" text-anchor="middle" class="m">1 ≤ 1/|G_q| + Σ_{i∈A} 1/ord_{G_q}(pᵢ)</text>
+  <text x="54" y="252" class="b">1. Pigeonhole ⇒ ∃ i ∈ A with ρ ≤ 2|A|.</text>
+  <text x="54" y="274" class="b">2. pᵢ^ρ ∈ ⟨−1, r⟩ and r^N ≡ 1 (N even):</text>
+  <text x="64" y="294" class="ma">⇒ (pᵢ^N)^ρ ≡ 1 (mod qᵇ)</text>
+  <text x="64" y="314" class="ma">⇒ ord_{G_q}(pᵢ) ≥ ord_{qᵇ}(pᵢ^N)</text>
+  <text x="54" y="344" class="b">3. So q | (pᵢ^(Nρ) − 1) for finite ρ!</text>
+  <text x="54" y="374" class="mg">All candidate primes = 325 total</text>
+  <text x="54" y="394" class="s">n=4: 34 · n=6: 35 · n=8: 43</text>
+  <text x="54" y="412" class="s">n=10: 192 · n=12: 21 (all verified)</text>
+
+  <line x1="344" y1="278" x2="372" y2="278" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <!-- Step 2 -->
+  <rect x="376" y="100" width="316" height="356" class="p"/>
+  <text x="394" y="126" class="sec">STEP 2 · MONOTONICITY IN b</text>
+  <text x="394" y="150" class="h">Kill All Higher Powers qᵇ</text>
+  <text x="394" y="174" class="b">Both min_G(qᵇ) and ord_{qᵇ}(pᵢ^N) are</text>
+  <text x="394" y="192" class="b">strictly non-decreasing in b for BOTH</text>
+  <text x="394" y="210" class="b">odd primes (b≥1) &amp; non-cyclic q=2 (b≥3):</text>
+  <rect x="394" y="226" width="280" height="44" fill="#080d18" stroke="#24385c"/>
+  <text x="534" y="253" text-anchor="middle" class="mg">rhs(q, b_cut) &lt; 1 ⇒ ∀ b′ ≥ b_cut killed!</text>
+  <text x="394" y="296" class="ma">Lean 4.36.0 Certified (325/325):</text>
+  <text x="394" y="320" class="m">• 269 primes rejected at b = 1</text>
+  <text x="394" y="342" class="m">•  56 surviving prime cutoffs:</text>
+  <text x="404" y="362" class="s">n=4: 9 · n=6: 8 · n=8: 10</text>
+  <text x="404" y="380" class="s">n=10: 20 · n=12: 9 prime powers</text>
+  <text x="394" y="414" class="b">Zero edge cases escape: q=2, pᵢ|q,</text>
+  <text x="394" y="432" class="b">and odd/even b all kernel-proved.</text>
+
+  <line x1="692" y1="278" x2="720" y2="278" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <!-- Step 3 -->
+  <rect x="724" y="100" width="324" height="356" class="pa"/>
+  <text x="742" y="126" class="sec seca">STEP 3 · NEW THEOREM 3.3+</text>
+  <text x="742" y="150" class="h">Coupled-Character Elimination</text>
+  <text x="742" y="174" class="b">Raw Eq. (3.2) left 3.60×10¹³ CRT pairs</text>
+  <text x="742" y="192" class="b">at n=10. Fix maximal-conductor χ ∈ Ψₑ:</text>
+  <rect x="742" y="208" width="288" height="72" fill="#140f07" stroke="#f59e0b"/>
+  <text x="754" y="230" class="ma">If ∃ ψᵢ≠1 (mod pᵢ^αᵢ), ψ_j (mod q):</text>
+  <text x="754" y="250" class="ma">  ψᵢ(−1)ψ_j(−1)=1 &amp; ψᵢ(r)ψ_j(r)=1</text>
+  <text x="754" y="270" class="mg">⇒ pᵢ | cond(χ) ⇒ i DROPS from (3.2)!</text>
+  <text x="742" y="304" class="b">Proof (3 lines): if χ_{pᵢ}=1, pick θ∈Ĝ_q</text>
+  <text x="742" y="322" class="b">with χ_q ψ_j θ ≠ 1 ⇒ χ′ = χψᵢψ_jθ ∈ Ψₑ</text>
+  <text x="742" y="340" class="b">has cond(χ′) &gt; cond(χ), contradiction!</text>
+  <text x="742" y="374" class="ma">n=4 : 5.04M →   1,025 (4,916×, 0.03s)</text>
+  <text x="742" y="394" class="ma">n=6 : 983K  →   2,481 (  396×, 0.03s)</text>
+  <text x="742" y="414" class="ma">n=8 : 17.8M →  49,605 (  359×, 0.38s)</text>
+  <text x="742" y="434" class="mg">n=10: 36T   →   2.90M (12.4M×, 47.1s)</text>
+
+  <line x1="1048" y1="278" x2="1076" y2="278" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <!-- Step 4 -->
+  <rect x="1080" y="100" width="284" height="356" class="pg"/>
+  <text x="1098" y="126" class="sec secg">STEP 4 · EXACT SETS Eⁿ(K)</text>
+  <text x="1098" y="150" class="h">Complete ∀ m ∈ ℕ</text>
+  <text x="1098" y="174" class="b">Exact local divisibility (odd LTE +</text>
+  <text x="1098" y="192" class="b">PV26 Lemma 3.2) + CRT traversal:</text>
+  <rect x="1098" y="210" width="248" height="148" fill="#06120e" stroke="#10b981"/>
+  <text x="1110" y="236" class="mg">n= 4 : 11 denoms (exact!)</text>
+  <text x="1110" y="260" class="mg">n= 6 :  8 denoms (exact!)</text>
+  <text x="1110" y="284" class="mg">n= 8 : 13 denoms (exact!)</text>
+  <text x="1110" y="308" class="mg">n=10 : 38 denoms (exact!)</text>
+  <text x="1110" y="332" class="ma">n=12 :  7 denoms (NEW!)</text>
+  <text x="1098" y="388" class="h" fill="#6ee7b7">Conjecture 1: PROVED</text>
+  <text x="1098" y="412" class="b">Verbatim match to PV26 Thm 4.1</text>
+  <text x="1098" y="430" class="b">&amp; Rem 4.2 + full new n=12 proof.</text>
+</svg>

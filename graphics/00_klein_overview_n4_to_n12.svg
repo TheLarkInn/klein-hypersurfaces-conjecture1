@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 620" width="1400" height="620">
+  <defs>
+    <style>
+      .bg { fill: #070b14; }
+      .p { fill: #0d1526; stroke: #24385c; stroke-width: 1.5; }
+      .pg { fill: #0b1f18; stroke: #34d399; stroke-width: 1.8; }
+      .pa { fill: #1c160c; stroke: #f59e0b; stroke-width: 1.8; }
+      .pc { fill: #0d1d33; stroke: #38bdf8; stroke-width: 1.8; }
+      .title { font-family: "Georgia", serif; font-size: 25px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-family: "Segoe UI", sans-serif; font-size: 13px; fill: #94a3b8; }
+      .sec { font-family: "Segoe UI", sans-serif; font-size: 11.5px; font-weight: 700; letter-spacing: 1px; fill: #38bdf8; }
+      .secg { fill: #34d399; } .seca { fill: #fbbf24; }
+      .big { font-family: "Georgia", serif; font-size: 29px; font-weight: 700; fill: #f8fafc; }
+      .h { font-family: "Segoe UI", sans-serif; font-size: 14px; font-weight: 700; fill: #f8fafc; }
+      .b { font-family: "Segoe UI", sans-serif; font-size: 12px; fill: #cbd5e1; }
+      .s { font-family: "Segoe UI", sans-serif; font-size: 11px; fill: #94a3b8; }
+      .m { font-family: "Consolas", monospace; font-size: 11.4px; fill: #7dd3fc; }
+      .mg { font-family: "Consolas", monospace; font-size: 11.4px; fill: #6ee7b7; }
+      .ma { font-family: "Consolas", monospace; font-size: 11.4px; fill: #fcd34d; }
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="620"/>
+  <text x="36" y="42" class="title">Klein Hypersurfaces: Conjecture 1 &amp; Hodge Conjecture Through Dimension 12</text>
+  <text x="36" y="65" class="sub">Unconditional resolution of Pastrana–Villaflor (arXiv:2611.29763v2, Dec 2026) for ALL degrees m ∈ ℕ · Zero MMP · 35 Lean 4.36.0 Theorems (Draft Pending Peer Review)</text>
+  <line x1="36" y1="80" x2="1364" y2="80" stroke="#1e293b" stroke-width="1.3"/>
+
+  <!-- 4 Top KPIs -->
+  <rect x="36" y="96" width="316" height="90" class="pg"/>
+  <text x="54" y="118" class="sec secg">UNCONDITIONAL HODGE (ALL m ∈ ℕ)</text>
+  <text x="54" y="152" class="big" fill="#6ee7b7">n = 2, 4, 8, 10, 12</text>
+  <text x="54" y="174" class="s">ZERO exceptions · no upper bound on degree m</text>
+
+  <rect x="372" y="96" width="316" height="90" class="pc"/>
+  <text x="390" y="118" class="sec">CONJECTURE 1 PRIME CUTOFFS</text>
+  <text x="390" y="152" class="big" fill="#7dd3fc">325 / 325 Primes</text>
+  <text x="390" y="174" class="s">All 325 candidate primes Lean 4.36.0 certified</text>
+
+  <rect x="708" y="96" width="316" height="90" class="pa"/>
+  <text x="726" y="118" class="sec seca">THEOREM 3.3+ COLLAPSE (n = 10)</text>
+  <text x="726" y="152" class="big" fill="#fcd34d">12.42M× smaller</text>
+  <text x="726" y="174" class="s">3.60×10¹³ → 2.90×10⁶ CRT pairs in 47.1s</text>
+
+  <rect x="1044" y="96" width="320" height="90" class="p"/>
+  <text x="1062" y="118" class="sec">FORMAL VERIFICATION</text>
+  <text x="1062" y="152" class="big">35 / 35 Lean PASS</text>
+  <text x="1062" y="174" class="s">0 sorry · 0 native_decide · standard axioms only</text>
+
+  <!-- 5 Dimension Cards across bottom -->
+  <rect x="36" y="206" width="250" height="384" class="pg"/>
+  <text x="52" y="232" class="sec secg">DIMENSION n = 4 (N = 6)</text>
+  <text x="52" y="256" class="h">Every Fourfold Yₘ⁴</text>
+  <text x="52" y="280" class="mg">Status: 100% PROVED</text>
+  <line x1="52" y1="294" x2="270" y2="294" stroke="#1e3a2f"/>
+  <text x="52" y="318" class="b">• Cand. primes: 34 → 9</text>
+  <text x="52" y="340" class="b">• Thm 3.3+: 1,025 pairs</text>
+  <text x="52" y="362" class="b">• Exhaustive time: 0.03s</text>
+  <text x="52" y="384" class="b">• |E⁴(K)| = 11 denoms</text>
+  <text x="52" y="416" class="m">{14,21,28,39,42,78,</text>
+  <text x="52" y="434" class="m"> 84,126,156,168,210}</text>
+  <text x="52" y="468" class="s">Removes e ≤ 10⁷ bound</text>
+  <text x="52" y="486" class="s">of Pastrana–Villaflor</text>
+  <text x="52" y="504" class="s">Thm 4.1 unconditionally.</text>
+  <rect x="52" y="530" width="218" height="42" fill="#06120e" stroke="#10b981"/>
+  <text x="161" y="556" text-anchor="middle" class="mg">0 Open Classes (∀ m)</text>
+
+  <rect x="304" y="206" width="250" height="384" class="pa"/>
+  <text x="320" y="232" class="sec seca">DIMENSION n = 6 (N = 8)</text>
+  <text x="320" y="256" class="h">Sixfolds Yₘ⁶</text>
+  <text x="320" y="280" class="ma">Status: 7/8 Denoms Closed</text>
+  <line x1="320" y1="294" x2="538" y2="294" stroke="#453211"/>
+  <text x="320" y="318" class="b">• Cand. primes: 35 → 8</text>
+  <text x="320" y="340" class="b">• Thm 3.3+: 2,481 pairs</text>
+  <text x="320" y="362" class="b">• Exhaustive time: 0.03s</text>
+  <text x="320" y="384" class="b">• |E⁶(K)| = 8 denoms</text>
+  <text x="320" y="416" class="m">{20,30,60,102,120,</text>
+  <text x="320" y="434" class="m"> 170,204,510}</text>
+  <text x="320" y="468" class="b">Sole open class (∀ m):</text>
+  <text x="320" y="488" class="ma">[m]₂₀₄ ∈ {20,44,128,152}</text>
+  <text x="320" y="508" class="s">Identical to ξ₆₈⁽²⁰⁴⁾ = ⟨53⟩</text>
+  <rect x="320" y="530" width="218" height="42" fill="#171108" stroke="#f59e0b"/>
+  <text x="429" y="556" text-anchor="middle" class="ma">1 Open Class (e = 204)</text>
+
+  <rect x="572" y="206" width="254" height="384" class="pg"/>
+  <text x="588" y="232" class="sec secg">DIMENSION n = 8 (N = 10)</text>
+  <text x="588" y="256" class="h">Every Eightfold Yₘ⁸</text>
+  <text x="588" y="280" class="mg">Status: 100% PROVED!</text>
+  <line x1="588" y1="294" x2="810" y2="294" stroke="#1e3a2f"/>
+  <text x="588" y="318" class="b">• Cand. primes: 43 → 10</text>
+  <text x="588" y="340" class="b">• Thm 3.3+: 49,605 pairs</text>
+  <text x="588" y="362" class="b">• Exhaustive time: 0.38s</text>
+  <text x="588" y="384" class="b">• |E⁸(K)| = 13 denoms</text>
+  <text x="588" y="414" class="mg">✓ e=2046 CLOSED:</text>
+  <text x="588" y="432" class="s">  10-term p=2 telescoping</text>
+  <text x="588" y="458" class="mg">✓ e=220 (2ξ₅₅) CLOSED:</text>
+  <text x="588" y="476" class="s">  Kang 2016 + Kang-free S₅</text>
+  <text x="588" y="494" class="s">  conic bundle (0 MMP!)</text>
+  <rect x="588" y="530" width="222" height="42" fill="#06120e" stroke="#10b981"/>
+  <text x="699" y="556" text-anchor="middle" class="mg">0 Open Classes (∀ m)</text>
+
+  <rect x="844" y="206" width="254" height="384" class="pg"/>
+  <text x="860" y="232" class="sec secg">DIMENSION n = 10 (N = 12)</text>
+  <text x="860" y="256" class="h">Every Tenfold Yₘ¹⁰</text>
+  <text x="860" y="280" class="mg">Status: 100% PROVED!</text>
+  <line x1="860" y1="294" x2="1082" y2="294" stroke="#1e3a2f"/>
+  <text x="860" y="318" class="b">• Cand. primes: 192 → 20</text>
+  <text x="860" y="340" class="b">• Thm 3.3+: 2.90M (47.1s)</text>
+  <text x="860" y="362" class="b">• |E¹⁰(K)| = 38 denoms</text>
+  <text x="860" y="392" class="mg">✓ 25 denoms: q &lt; 65</text>
+  <text x="860" y="416" class="mg">✓ 12 denoms (q≥65): D+S</text>
+  <text x="860" y="434" class="s">  incl. e = 8190 Mersenne</text>
+  <text x="860" y="460" class="mg">✓ e=195 → 5ξ₃₉ (6 terms)</text>
+  <text x="860" y="478" class="s">  Zero ξ₆₅ component!</text>
+  <rect x="860" y="530" width="222" height="42" fill="#06120e" stroke="#10b981"/>
+  <text x="971" y="556" text-anchor="middle" class="mg">0 Open Classes (∀ m)</text>
+
+  <rect x="1116" y="206" width="248" height="384" class="pg"/>
+  <text x="1132" y="232" class="sec secg">DIMENSION n = 12 (N = 14)</text>
+  <text x="1132" y="256" class="h">Every 12-Fold Yₘ¹²</text>
+  <text x="1132" y="280" class="mg">Status: 100% PROVED!</text>
+  <line x1="1132" y1="294" x2="1348" y2="294" stroke="#1e3a2f"/>
+  <text x="1132" y="318" class="b">• A_primes = {2, 3} only!</text>
+  <text x="1132" y="340" class="b">• Cand. primes: 21 → 9</text>
+  <text x="1132" y="362" class="b">• Thm 3.3+: 1.86M (20.1s)</text>
+  <text x="1132" y="384" class="b">• |E¹²(K)| = 7 denoms</text>
+  <text x="1132" y="414" class="m">{254, 508, 762, 3279,</text>
+  <text x="1132" y="432" class="m"> 6558, 10922, 32766}</text>
+  <text x="1132" y="464" class="mg">✓ ALL 7/7 pure Kubert!</text>
+  <text x="1132" y="484" class="s">  α₀(3279) = Σ s₃,₃ʲ (0 D)</text>
+  <rect x="1132" y="530" width="216" height="42" fill="#06120e" stroke="#10b981"/>
+  <text x="1240" y="556" text-anchor="middle" class="mg">0 Open Classes (∀ m)</text>
+</svg>

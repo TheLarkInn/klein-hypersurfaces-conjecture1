@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 500" width="1400" height="500">
+  <defs>
+    <style>
+      .bg { fill: #070b14; }
+      .p { fill: #0d1526; stroke: #24385c; stroke-width: 1.6; }
+      .pa { fill: #1c160c; stroke: #f59e0b; stroke-width: 1.8; }
+      .pg { fill: #0b1f18; stroke: #34d399; stroke-width: 1.8; }
+      .pc { fill: #0d1d33; stroke: #38bdf8; stroke-width: 1.8; }
+      .title { font-family: "Georgia", serif; font-size: 24px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-family: "Segoe UI", sans-serif; font-size: 13px; fill: #94a3b8; }
+      .sec { font-family: "Segoe UI", sans-serif; font-size: 11.5px; font-weight: 700; letter-spacing: 1px; fill: #38bdf8; }
+      .seca { fill: #fbbf24; } .secg { fill: #34d399; }
+      .h { font-family: "Segoe UI", sans-serif; font-size: 14.5px; font-weight: 700; fill: #f8fafc; }
+      .b { font-family: "Segoe UI", sans-serif; font-size: 12px; fill: #cbd5e1; }
+      .s { font-family: "Segoe UI", sans-serif; font-size: 11px; fill: #94a3b8; }
+      .m { font-family: "Consolas", monospace; font-size: 11.3px; fill: #7dd3fc; }
+      .ma { font-family: "Consolas", monospace; font-size: 11.3px; fill: #fcd34d; }
+      .mg { font-family: "Consolas", monospace; font-size: 11.3px; fill: #6ee7b7; }
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="500"/>
+  <text x="36" y="42" class="title">Techniques 2 &amp; 3 · Universal Mersenne Telescoping &amp; Kang-Free S₅ Plane Conic Bundle</text>
+  <text x="36" y="64" class="sub">How every open denominator in n = 8, 10, 12 closes cleanly without the Minimal Model Program or Kang's gapped Theorem 3.1</text>
+  <line x1="36" y1="80" x2="1364" y2="80" stroke="#1e293b" stroke-width="1.3"/>
+
+  <!-- Left Half: Technique 2 Universal Telescoping -->
+  <rect x="36" y="100" width="648" height="368" class="pc"/>
+  <text x="56" y="128" class="sec">TECHNIQUE 2 · UNIVERSAL PURE-KUBERT TELESCOPING (ALL N ≥ 3)</text>
+  <text x="56" y="152" class="h">Infinite Family e_N = 2(2^N − 1) Closed in One Identity</text>
+  <text x="56" y="176" class="b">For any N ≥ 3, m_N = 2^(N−1) gives r ≡ 3·2^(N−1) − 1 (mod e_N), whose powers</text>
+  <text x="56" y="194" class="b">are {1} ∪ {2^N − 1 + 2ʲ : 1 ≤ j ≤ N−2} ∪ {3·2^(N−1) − 1}. Summing s_{2, 2ʲ}:</text>
+
+  <rect x="56" y="210" width="608" height="62" fill="#081224" stroke="#38bdf8"/>
+  <text x="360" y="236" text-anchor="middle" class="ma">Σ_{j=0}^{N−2} s_{2, 2ʲ} − s_{2, 2^(N−1)−1}  =  α₀(e_N)</text>
+  <text x="360" y="258" text-anchor="middle" class="m">− (2^(N−1)−1, 3·2^(N−1)−1) − (2^(N−1), 3·2^(N−1)−2) + (2^N−2, 2^N)  ∈  D + S</text>
+
+  <text x="56" y="298" class="mg">Closes ENTIRE infinite ladder simultaneously:</text>
+  <text x="56" y="320" class="m">  e = 30 (n=2) · 126 (n=4) · 510 (n=6) · 2046 (n=8) · 8190 (n=10) · 32766 (n=12)</text>
+
+  <line x1="56" y1="338" x2="664" y2="338" stroke="#1e293b"/>
+  <text x="56" y="362" class="h">Plus Exact p = 3 Zero-D-Pair &amp; Tenfold e = 195 Reductions</text>
+  <text x="56" y="386" class="mg">• n = 12, e ∈ {3279, 6558}:  α₀(e) = Σ_{j=0}^{6} s_{3, 3ʲ}  (ZERO D-pairs!)</text>
+  <text x="56" y="408" class="mg">• n = 10, all 11 remaining q≥65 denoms: exact D_e + S_e certificates</text>
+  <text x="56" y="430" class="mg">• n = 10, e = 195: α₀(195) + 5·ξ₃₉ ∈ D + S (6 Kubert terms; ZERO ξ₆₅!)</text>
+  <text x="56" y="452" class="s">All verified over ANY AddCommGroup M in Lean 4.36.0 (cert_kubert_mod_D_soundness).</text>
+
+  <!-- Right Half: Technique 3 Kang-Free S5 Conic Bundle -->
+  <rect x="708" y="100" width="656" height="368" class="pg"/>
+  <text x="728" y="128" class="sec secg">TECHNIQUE 3 · KANG-FREE S₅-SYMMETRIC PLANE CONIC BUNDLE (e = 220)</text>
+  <text x="728" y="152" class="h">Closing ξ₅₅ on X₁₁₀⁴ Without Kang (2016) or the MMP</text>
+  <text x="728" y="176" class="b">13-term Kubert identity reduces α₀(220) to 2·ξ₅₅, ξ₅₅ = (27,37,47,55,67,97)₁₁₀.</text>
+  <text x="728" y="194" class="b">Let S₅ permute (x₀,x₁,x₂,x₄,x₅) fixing x₃; K_sym = ∩_{σ∈S₅} ker(σ·ξ₅₅):</text>
+
+  <rect x="728" y="210" width="616" height="72" fill="#06120e" stroke="#10b981"/>
+  <text x="742" y="232" class="mg">Invariants: zᵢ = xᵢ¹⁰,  u = (x₀x₁x₂x₄x₅)²,  Y = x₃⁵⁵/(x₀x₁x₂x₄x₅)</text>
+  <text x="742" y="252" class="ma">Exact lattice det = 10³ · 2 · 55 = 110,000 = |K_sym / Δ|</text>
+  <text x="742" y="272" class="m">Z = X₁₁₀⁴/(K_sym ⋊ S₅) ⊂ ℙ(1,2,3,4,1,5) → ℙ(1,2,3,1)  (deg e₄ = ⌊11/4⌋ = 2!)</text>
+
+  <text x="728" y="308" class="b">Newton's p₁₁ identity gives exact smooth generic plane conic fiber:</text>
+  <text x="728" y="328" class="ma">  C₂(e₁,e₂,e₃)·e₄² + C₁·e₄ + C₀ + u·Y² = 0   (C₂(1,0,0)=22, Δ(0)=−33 ≠ 0)</text>
+  <text x="728" y="356" class="b">1. Tsen's theorem over lines in ℙ³ ⇒ smooth model Z̃ has CH₀(Z̃) = ℤ.</text>
+  <text x="728" y="376" class="b">2. Bloch–Srinivas (1983) / Conte–Murre (1978) + Lefschetz (1,1) on D̃₃:</text>
+  <text x="738" y="396" class="mg">   ⇒ H²'²(Z̃, ℚ) = H²'²(Z̃, ℚ)_alg  (100% classical, zero MMP!)</text>
+  <text x="728" y="418" class="b">3. Galois stabilizer H₅ = {1,31,71,81,91} acts by EVEN 5-cycles (sgn = +1)</text>
+  <text x="738" y="436" class="b">   ⇒ η₊ = Σ sgn(σ)ω_{σ·ξ₅₅} ≠ 0 descends &amp; pulls back to V(ξ₅₅)!</text>
+  <text x="728" y="456" class="s">Lean: cert_xi55_s5_conic_bundle_on_X110_4 + cert_xi55_galois_s5_even_stabilizer_audit (0 axioms!)</text>
+</svg>
