@@ -7,6 +7,7 @@
 - **Terse Paper (Markdown):** [`PAPER.md`](PAPER.md)
 - **Typeset Paper (PDF):** [`PAPER.pdf`](PAPER.pdf)
 - **Full LaTeX Source:** [`tex/paper_klein_conjecture1.tex`](tex/paper_klein_conjecture1.tex)
+- **Specialist Review Dossier (7 Referee Questions & Lean vs. Unverified Boundary):** [`SPECIALIST_REVIEW_DOSSIER.md`](SPECIALIST_REVIEW_DOSSIER.md)
 - **Cryptographic Priority Timestamps (`$0.00` FreeTSA + DigiCert RFC 3161):** [`timestamps/VERIFY_TIMESTAMP.md`](timestamps/VERIFY_TIMESTAMP.md)
 
 ---
@@ -26,9 +27,11 @@ Combining the pigeonhole step $`\rho \le 2|A|`$, the exact quotient-order bound 
 
 ---
 
-## Independent Verification (Lean 4.36.0 / Mathlib)
+## Machine Verification (Lean 4.36.0) vs. Unverified / Peer-Review Boundary
 
-Every arithmetic lemma, prime-power cutoff (`325 / 325`), Kubert identity, and conic-bundle equation is verified by the Lean 4.36.0 kernel (`0 sorry`, `0 native_decide`, standard axioms only):
+- **Machine-verified in Lean 4.36.0 (`lean/HodgeTurn116..119*.lean`, `35` theorems/lemmas, `0 sorry`, `0 native_decide`, standard axioms only):** Pigeonhole bound $`\rho \le 2|A|`$, quotient-order bound, odd-$`q`$ & $`q=2`$ monotonicity, **Theorem 3.3+ (Coupled-Character Elimination)**, all `325 / 325` prime-power cutoffs, Universal Mersenne telescoping ($`\forall N \ge 3`$), exact Kubert reductions (`n=6 e=204 = ξ_68`, `n=8 e=220 → 2ξ_55`, `n=10 e=195 → 5ξ_39`, `n=10` `q ≥ 65`, `n=12` `7/7`), and the algebraic equations + Galois stabilizer audit for the $`X_{110}^4`$ $`S_5`$-symmetric conic bundle.
+- **NOT Lean-certified (requires specialist review / independent re-verification):** Pastrana–Villaflor's geometric reduction (`arXiv:2611.29763v2` Thms. 0.3, 3.3, Cor. 0.5), completeness of the integer factorizations generating the `325` candidate primes, the external Python/C++ CRT subset-enumeration driver, classical geometric descent for the $`X_{110}^4`$ conic bundle (Tsen + Bloch–Srinivas / Conte–Murre + Lefschetz `(1,1)`), and small-denominator ($`q < 65`$) closures citing `PV26` / `MMRV26`.
+- **Full 7-Question Referee Audit (including zero dependence on `fermat-hodge-d-lt-65-draft` and timing vs. correctness distinction for RFC 3161 timestamps):** See [`SPECIALIST_REVIEW_DOSSIER.md`](SPECIALIST_REVIEW_DOSSIER.md).
 
 ```bash
 lake env lean lean/HodgeTurn116KleinBreakthroughCert.lean
@@ -37,4 +40,4 @@ lake env lean lean/HodgeTurn118KleinN10AndAuditCert.lean
 lake env lean lean/HodgeTurn119KleinN10HodgeAndN12Cert.lean
 ```
 
-All file digests are recorded in [`SHA256SUMS.txt`](SHA256SUMS.txt) and cryptographically priority-timestamped via independent RFC 3161 authorities ([`timestamps/VERIFY_TIMESTAMP.md`](timestamps/VERIFY_TIMESTAMP.md)).
+All originally frozen file digests are recorded in [`SHA256SUMS.txt`](SHA256SUMS.txt) and cryptographically priority-timestamped via independent RFC 3161 authorities ([`timestamps/VERIFY_TIMESTAMP.md`](timestamps/VERIFY_TIMESTAMP.md); note that RFC 3161 timestamps prove timing only, not correctness or originality).
